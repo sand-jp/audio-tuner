@@ -1,0 +1,18 @@
+{
+	"required": true,
+	"package": "sand.audiotuner.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"ChannelHandleAccessor",
+		"ChannelMixin",
+		"LibraryMixin",
+		"MinecraftMixin",
+		"OptionsMixin",
+		"SoundEngineAccessor",
+		"SoundEngineMixin",
+		"SoundManagerAccessor"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

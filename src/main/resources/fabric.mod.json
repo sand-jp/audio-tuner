@@ -1,0 +1,26 @@
+{
+	"schemaVersion": 1,
+	"id": "audio_tuner",
+	"version": "${version}",
+	"name": "Audio Tuner",
+	"description": "Tune how the game sounds on your speakers or headphones: an equalizer, reverb, a night mode and more, for all sounds or by category.",
+	"authors": ["sand-jp"],
+	"contact": {
+		"homepage": "https://modrinth.com/mod/audio-tuner",
+		"sources": "https://github.com/sand-jp/audio-tuner",
+		"issues": "https://github.com/sand-jp/audio-tuner/issues"
+	},
+	"license": "MIT",
+	"icon": "assets/audio_tuner/icon.png",
+	"environment": "client",
+	"mixins": ["audio_tuner.mixins.json"],
+	"entrypoints": {
+		"client": ["sand.audiotuner.AudioTuner"],
+		"modmenu": ["sand.audiotuner.client.TunerModMenu"]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "${games}",
+		"java": ">=25"
+	}
+}
